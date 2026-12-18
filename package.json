@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "electron": "^42.11.16",
-    "electron-builder": "^26.15.3"
+    "electron-builder": "^26.18.0"
   },
   "scripts": {
     "start": "electron .",
@@ -28,5 +28,8 @@
       "copyViaMTP_SR.ps1"
     ],
     "productName": "TripSitter"
+  },
+  "overrides": {
+    "tar": "^8.1.9"
   }
 }

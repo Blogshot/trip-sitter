@@ -2,10 +2,10 @@ const fs = require('fs')
 
 module.exports = {
 
-  convertFile: function convertFile(filePath, tmpDir) {
+  convertFile: async function convertFile(filePath, tmpDir) {
 
     // extract audio metadata from tmpDir
-    var audioFile = fs.readdirSync(tmpDir).filter(function (file) { return file.match(".*\.ogg") })[0]
+    var audioFile = fs.readdirSync(tmpDir).filter(function (file) { return file.match(".*\\.ogg") })[0]
 
     var mm = require('music-metadata');
 
@@ -82,7 +82,7 @@ module.exports = {
 
   deployToGame: async function deployToGame(path, gameDir, fallbackDir, mapper) {
 
-    var synth = fs.readdirSync(path).filter(function (file) { return file.match(".*\.synth") })[0]
+    var synth = fs.readdirSync(path).filter(function (file) { return file.match(".*\\.synth") })[0]
 
     // write synth into custom song locations
 
